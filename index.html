@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Program Lineup</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="lineup-shell">
+    <section class="register-panel" id="registrationPage" aria-label="Program registration">
+      <div class="register-photo">
+        <img src="graduation-program.png" alt="Graduates singing during a program ceremony">
+        <span class="photo-badge">Register Now</span>
+      </div>
+
+      <div class="register-content">
+        <p class="eyebrow">Welcome Guest</p>
+        <h1>Program Registration</h1>
+        <p class="subtitle">Enter your details to continue to the full program lineup.</p>
+
+        <form class="register-form" id="registrationForm" name="program-registration" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="program-registration">
+          <input type="hidden" id="registeredAt" name="registeredAt">
+          <p class="hidden-field">
+            <label>Do not fill this field <input name="bot-field"></label>
+          </p>
+
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Enter your name" required>
+
+          <label for="contact">Contact</label>
+          <input type="tel" id="contact" name="contact" placeholder="Phone number or email" required>
+
+          <button type="submit">Register & View Lineup</button>
+          <p class="form-message" id="formMessage" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="event-panel is-hidden" id="programLineup" aria-label="Program lineup">
+      <div class="event-visual">
+        <img src="graduation-program.png" alt="Graduates singing during a program ceremony">
+        <span class="pulse-ring ring-one"></span>
+        <span class="pulse-ring ring-two"></span>
+        <span class="photo-badge">Graduation Celebration</span>
+      </div>
+
+      <div class="event-content">
+        <p class="eyebrow">Saturday, 24 August 2026</p>
+        <h1>Annual Youth Program</h1>
+        <p class="subtitle"><span id="guestGreeting">Welcome</span>. Here is the program lineup for worship, talks, performances, awards, and closing remarks.</p>
+
+        <div class="program-list">
+          <article class="program-item">
+            <time>08:30 AM</time>
+            <div>
+              <h2>Arrival & Registration</h2>
+              <p>Guest check-in, name tags, and welcome music.</p>
+            </div>
+          </article>
+
+          <article class="program-item">
+            <time>09:00 AM</time>
+            <div>
+              <h2>Opening Prayer</h2>
+              <p>A short prayer and welcome from the program host.</p>
+            </div>
+          </article>
+
+          <article class="program-item">
+            <time>09:25 AM</time>
+            <div>
+              <h2>Praise & Worship</h2>
+              <p>Choir ministration and congregational singing.</p>
+            </div>
+          </article>
+
+          <article class="program-item">
+            <time>10:10 AM</time>
+            <div>
+              <h2>Keynote Message</h2>
+              <p>Main speaker session with practical encouragement.</p>
+            </div>
+          </article>
+
+          <article class="program-item">
+            <time>11:20 AM</time>
+            <div>
+              <h2>Drama & Spoken Word</h2>
+              <p>Creative stage performances from invited groups.</p>
+            </div>
+          </article>
+
+          <article class="program-item">
+            <time>12:15 PM</time>
+            <div>
+              <h2>Awards & Closing</h2>
+              <p>Recognition, announcements, final prayer, and photos.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
